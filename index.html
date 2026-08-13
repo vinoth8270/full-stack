@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ShipyWale | Fast Shipping & E-Commerce</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <nav class="navbar">
+        <div class="brand">ShipyWale</div>
+        <div class="nav-links">
+          <a href="#services">Services</a>
+          <a href="#tracking">Track Parcel</a>
+          <a href="#offers">Offers</a>
+        </div>
+        <div class="cart-pill">📦 <span id="cartCount">0</span></div>
+      </nav>
+
+      <div class="hero-content">
+        <div>
+          <p class="eyebrow">Fast shipping platform</p>
+          <h1>Deliver every order with speed and confidence</h1>
+          <p>Choose express delivery, secure packing, and live parcel tracking from one simple dashboard.</p>
+          <a class="btn primary" href="#services">Book Shipment</a>
+        </div>
+        <div class="hero-card">
+          <h3>Free Pickup Today</h3>
+          <p>Schedule a courier pickup in under 2 minutes</p>
+          <button class="btn secondary">Get Started</button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section id="services" class="section">
+        <div class="section-head">
+          <h2>Shipping Services</h2>
+          <p>Simple tools for fast, safe, and reliable delivery.</p>
+        </div>
+        <div id="productGrid" class="product-grid"></div>
+      </section>
+
+      <section id="tracking" class="section tracking-section">
+        <div class="section-head">
+          <h2>Track Your Parcel</h2>
+          <p>Enter your tracking number to see the latest update.</p>
+        </div>
+        <div class="tracking-layout">
+          <form id="trackingForm" class="tracking-form">
+            <label for="orderId">Tracking Number</label>
+            <input id="orderId" type="text" placeholder="Example: SW-2048" required />
+            <button class="btn primary" type="submit">Track</button>
+          </form>
+          <div id="trackingResult" class="tracking-result">
+            <p class="muted">No tracking info yet. Enter a tracking number to view updates.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="offers" class="section">
+        <div class="offer-box">
+          <h3>Weekend Offer</h3>
+          <p>Get 15% off on premium packing and same-day dispatch.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>© 2026 ShipyWale. Fast delivery for modern shopping.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
